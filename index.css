@@ -1,0 +1,154 @@
+body {
+  margin: 0;
+ background-color: #F0F0E7;
+background-image:
+  radial-gradient(circle, rgba(30, 30, 30, 0.12) 1px, transparent 1.5px),
+  radial-gradient(circle at bottom left, #0076ff, #F0F0E7 65%);
+background-size: 24px 24px, 100% 100%;
+background-repeat: repeat, no-repeat;
+  min-height: 100vh;
+  color: rgb(245, 245, 245);
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+  padding: 60px;
+  box-sizing: border-box;
+}
+
+h1 {
+  letter-spacing: -2px;
+  max-width: 800px;
+  line-height: 1;
+  color: #1e1e1e;
+  font-size: 60px;
+}
+
+p {
+  letter-spacing: -0.5px;
+  font-size: 18px;
+  text-shadow: 2px 1px 3px rgba(0, 0, 0, 0.731);
+}
+.intro {
+  color: #1e1e1e;
+  font-size: 22px;
+  font-weight: 700;
+  text-shadow: none;
+}
+.button {
+  display: inline-block;
+  margin-top: 15px;
+  background-color: #242222;
+  color: #F0F0E7;
+  border: none;
+  box-shadow: 5px 5px 6px rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  font-size: 9px;
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 2px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.button:active {
+  box-shadow: 2px 2px 3px rgb(255, 255, 255);
+  transform: translateY(2px);
+}
+.whatsapp-button {
+  background-color: #25D366;
+  color: #1e1e1e;
+  margin-left: 8px;
+}
+@media (max-width: 600px) {
+  body {
+    padding: 32px 24px;
+  }
+
+  h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .intro {
+    font-size: 18px;
+  }
+
+  .button {
+    padding: 14px 16px;
+    font-size: 10px;
+  }
+}.projects {
+  margin-top: 72px;
+  color: #1e1e1e;
+}
+
+.projects h2 {
+  margin: 0 0 24px;
+  font-size: clamp(28px, 4vw, 40px);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.project-card {
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  background-color: #F0F0E7;
+  color: #1e1e1e;
+  text-decoration: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.project-card:focus-visible {
+  outline: 3px solid #0076ff;
+  outline-offset: 4px;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 16px;
+}
+
+.project-content h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.project-content p {
+  margin: 8px 0 0;
+  color: #4a4a4a;
+  font-size: 14px;
+  text-shadow: none;
+}.site-footer {
+  margin-top: 72px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(30, 30, 30, 0.2);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+  color: #4a4a4a;
+  font-size: 14px;
+  text-shadow: none;
+}
